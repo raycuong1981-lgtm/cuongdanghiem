@@ -1,0 +1,287 @@
+/* ===== Cường Đa Nghiệm — shared styles ===== */
+:root{
+  --ivory: #f5f1e8;
+  --ivory-alt: #ece5d4;
+  --navy: #1c3b53;
+  --navy-deep: #12293c;
+  --card: #ffffff;
+  --card-border: #ddd5c0;
+  --text: #1c3b53;
+  --text-muted: #5b6672;
+  --terracotta: #c15b3a;
+  --terracotta-hover: #a94d2f;
+  --radius: 14px;
+  --maxw: 1180px;
+}
+
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  background:var(--ivory);
+  color:var(--text);
+  font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif;
+  line-height:1.5;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+a{color:inherit;text-decoration:none;}
+img{max-width:100%;display:block;}
+ul{list-style:none;}
+button{font-family:inherit;cursor:pointer;}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 24px;}
+
+.glow-bg{
+  position:fixed;
+  inset:0;
+  z-index:-1;
+  background:
+    radial-gradient(700px 500px at 15% 0%, rgba(28,59,83,.05), transparent 60%),
+    radial-gradient(700px 500px at 90% 20%, rgba(193,91,58,.06), transparent 60%),
+    var(--ivory);
+}
+
+/* ---- logo mark ---- */
+.logo-mark{width:34px;height:34px;flex-shrink:0;}
+.logo{display:inline-flex;align-items:center;gap:10px;}
+.logo .logo-word{
+  font-weight:800;font-size:17px;letter-spacing:.02em;
+  text-transform:uppercase;color:var(--ivory);
+}
+.logo .logo-tagline{
+  display:block;font-size:10px;font-weight:700;letter-spacing:.04em;
+  text-transform:uppercase;color:var(--terracotta);margin-top:1px;
+}
+
+/* ---- header ---- */
+header.site-header{
+  position:sticky;top:0;z-index:100;
+  background:var(--navy);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.nav-wrap{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:14px 24px;max-width:var(--maxw);margin:0 auto;
+}
+nav.main-nav ul{display:flex;gap:30px;align-items:center;}
+nav.main-nav a{
+  font-size:14px;font-weight:600;color:#d7dde3;
+  transition:color .2s;white-space:nowrap;
+}
+nav.main-nav a:hover{color:#fff;}
+nav.main-nav a.active{color:var(--terracotta);}
+.menu-toggle{display:none;background:none;border:none;color:#fff;font-size:24px;}
+
+@media(max-width:900px){
+  nav.main-nav{
+    position:fixed;top:63px;left:0;right:0;bottom:0;
+    background:var(--navy);
+    transform:translateX(100%);
+    transition:transform .25s ease;
+    padding:24px;
+    z-index:99;
+  }
+  nav.main-nav.open{transform:translateX(0);}
+  nav.main-nav ul{flex-direction:column;align-items:flex-start;gap:20px;}
+  .menu-toggle{display:block;}
+}
+
+/* ---- badge pill ---- */
+.pill{
+  display:inline-flex;align-items:center;gap:8px;
+  border:1px solid rgba(193,91,58,.4);
+  background:rgba(193,91,58,.08);
+  color:var(--terracotta-hover);
+  font-size:12px;font-weight:700;letter-spacing:.03em;
+  padding:8px 18px;border-radius:999px;
+  text-transform:uppercase;
+}
+
+/* ---- buttons ---- */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:15px 28px;border-radius:10px;
+  font-size:15px;font-weight:700;border:none;
+  transition:transform .15s ease, background .2s ease, box-shadow .2s ease;
+}
+.btn:hover{transform:translateY(-2px);}
+.btn-primary{
+  background:var(--terracotta);color:#fff;
+  box-shadow:0 8px 24px rgba(193,91,58,.25);
+}
+.btn-primary:hover{background:var(--terracotta-hover);}
+.btn-outline{
+  background:transparent;
+  border:1.5px solid var(--navy);
+  color:var(--navy);
+}
+.btn-outline:hover{background:rgba(28,59,83,.06);}
+.btn-block{width:100%;}
+
+/* ---- hero ---- */
+.hero{
+  text-align:center;
+  padding:90px 24px 60px;
+  max-width:900px;margin:0 auto;
+}
+.hero h1{
+  font-size:52px;font-weight:800;line-height:1.15;
+  margin:24px 0 22px;color:var(--navy);
+}
+.hero h1 em{
+  font-style:italic;font-family:Georgia,serif;
+  color:var(--terracotta);
+}
+.hero p{
+  color:var(--text-muted);font-size:17px;max-width:680px;margin:0 auto 34px;
+}
+.hero p b{color:var(--navy);}
+.hero-actions{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:26px;}
+.ai-link{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(28,59,83,.05);border:1px solid rgba(28,59,83,.15);
+  padding:10px 20px;border-radius:999px;font-size:14px;font-weight:600;color:var(--terracotta-hover);
+  margin-bottom:34px;
+}
+.trust-row{
+  display:flex;gap:28px;justify-content:center;flex-wrap:wrap;
+  color:var(--text-muted);font-size:13px;font-weight:600;
+}
+.trust-row span{display:inline-flex;align-items:center;gap:6px;}
+
+@media(max-width:640px){
+  .hero h1{font-size:34px;}
+  .hero{padding:60px 20px 40px;}
+}
+
+/* ---- section ---- */
+.section{padding:80px 24px;}
+.section-head{text-align:center;max-width:700px;margin:0 auto 50px;}
+.section-head .pill{margin-bottom:18px;}
+.section-head h2{font-size:36px;font-weight:800;margin-bottom:14px;color:var(--navy);}
+.section-head p{color:var(--text-muted);font-size:16px;}
+
+/* ---- grid / cards ---- */
+.grid{display:grid;gap:24px;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+@media(max-width:900px){.grid-3,.grid-4{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:600px){.grid-3,.grid-4,.grid-2{grid-template-columns:1fr;}}
+
+.card{
+  background:var(--card);
+  border:1px solid var(--card-border);
+  border-radius:var(--radius);
+  padding:28px;
+  transition:transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+}
+.card:hover{transform:translateY(-4px);border-color:rgba(193,91,58,.5);box-shadow:0 12px 30px rgba(28,59,83,.08);}
+.card .icon{
+  width:48px;height:48px;border-radius:12px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:22px;margin-bottom:18px;
+  background:var(--navy);
+}
+.card h3{font-size:18px;font-weight:700;margin-bottom:10px;color:var(--navy);}
+.card p{color:var(--text-muted);font-size:14px;}
+
+.product-card{
+  background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);
+  overflow:hidden;
+}
+.product-thumb{
+  height:170px;
+  background:var(--navy);
+  display:flex;align-items:center;justify-content:center;font-size:44px;
+}
+.product-body{padding:20px;}
+.product-body .tag{color:var(--terracotta-hover);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.03em;}
+.product-body h3{font-size:17px;font-weight:700;margin:8px 0;color:var(--navy);}
+.product-body p{color:var(--text-muted);font-size:13px;margin-bottom:14px;}
+.price-row{display:flex;align-items:center;justify-content:space-between;}
+.price{color:var(--navy);font-weight:800;font-size:17px;}
+.price del{color:var(--text-muted);font-weight:400;font-size:13px;margin-left:6px;}
+
+/* ---- stats ---- */
+.stats{display:flex;justify-content:center;gap:60px;flex-wrap:wrap;text-align:center;}
+.stats .num{font-size:38px;font-weight:800;color:var(--terracotta);}
+.stats .label{color:var(--text-muted);font-size:13px;margin-top:6px;}
+
+/* ---- CTA banner ---- */
+.cta-banner{
+  max-width:var(--maxw);margin:0 auto 90px;
+  background:var(--navy);
+  border-radius:24px;
+  padding:60px 40px;text-align:center;
+}
+.cta-banner h2{font-size:30px;font-weight:800;margin-bottom:14px;color:#fff;}
+.cta-banner p{color:#c7d0d8;margin-bottom:28px;}
+.cta-banner .btn-outline{border-color:rgba(255,255,255,.4);color:#fff;}
+.cta-banner .btn-outline:hover{background:rgba(255,255,255,.08);}
+
+/* ---- forms ---- */
+.form-card{
+  background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);
+  padding:36px;max-width:620px;margin:0 auto;
+}
+.form-row{margin-bottom:18px;}
+.form-row label{display:block;font-size:13px;font-weight:700;margin-bottom:8px;color:var(--navy);}
+.form-row input,.form-row textarea,.form-row select{
+  width:100%;padding:13px 14px;border-radius:10px;
+  background:var(--ivory);border:1px solid var(--card-border);
+  color:var(--navy);font-size:14px;font-family:inherit;
+}
+.form-row input:focus,.form-row textarea:focus,.form-row select:focus{outline:1.5px solid var(--terracotta);}
+.form-row textarea{resize:vertical;min-height:120px;}
+
+/* ---- footer ---- */
+footer.site-footer{
+  background:var(--navy);
+  padding:60px 24px 30px;
+  margin-top:60px;
+}
+.footer-grid{
+  display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;
+  max-width:var(--maxw);margin:0 auto 40px;
+}
+.footer-grid h4{font-size:14px;margin-bottom:16px;color:#fff;}
+.footer-grid p{color:#aab6c0;font-size:13px;max-width:280px;}
+.footer-grid ul li{margin-bottom:10px;}
+.footer-grid ul a{color:#aab6c0;font-size:13px;transition:color .2s;}
+.footer-grid ul a:hover{color:var(--terracotta);}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);
+  padding-top:24px;max-width:var(--maxw);margin:0 auto;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
+  color:#8a97a3;font-size:12px;
+}
+@media(max-width:800px){.footer-grid{grid-template-columns:1fr 1fr;}}
+
+/* ---- page hero (inner pages) ---- */
+.page-hero{text-align:center;padding:70px 24px 40px;max-width:760px;margin:0 auto;}
+.page-hero h1{font-size:42px;font-weight:800;margin:20px 0 16px;color:var(--navy);}
+.page-hero p{color:var(--text-muted);font-size:16px;}
+
+/* ---- table (tier table) ---- */
+.tier-table{width:100%;border-collapse:collapse;max-width:900px;margin:0 auto;background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--card-border);}
+.tier-table th,.tier-table td{padding:16px;text-align:left;border-bottom:1px solid var(--card-border);font-size:14px;}
+.tier-table th{color:var(--text-muted);text-transform:uppercase;font-size:12px;letter-spacing:.04em;background:var(--ivory-alt);}
+.tier-table td:first-child,.tier-table th:first-child{color:var(--navy);font-weight:700;}
+.tier-table tr:last-child td{border-bottom:none;}
+
+/* ---- job listing ---- */
+.job-item{
+  display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;
+  background:var(--card);border:1px solid var(--card-border);border-radius:var(--radius);
+  padding:24px 28px;margin-bottom:16px;
+}
+.job-item h3{font-size:17px;margin-bottom:6px;color:var(--navy);}
+.job-meta{color:var(--text-muted);font-size:13px;display:flex;gap:14px;flex-wrap:wrap;}
+
+/* ---- team member ---- */
+.team-card{text-align:center;}
+.avatar{
+  width:96px;height:96px;border-radius:50%;margin:0 auto 16px;
+  background:var(--navy);color:var(--ivory);
+  display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:800;
+}
