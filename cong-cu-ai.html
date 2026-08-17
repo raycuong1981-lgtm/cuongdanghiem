@@ -4,21 +4,39 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Công Cụ AI — Cường Đa Nghiệm</title>
-<meta name="description" content="Trải nghiệm miễn phí bộ công cụ AI của Cường Đa Nghiệm giúp quán nhỏ marketing và vận hành hiệu quả hơn.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='36' fill='%231c3b53'/%3E%3Cpath d='M72,66 L34,168 L166,168 L128,66' fill='none' stroke='%23f5f1e8' stroke-width='22' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='100' cy='60' r='13' fill='%23c15b3a'/%3E%3C/svg%3E">
+<meta name="description" content="Bộ công cụ AI miễn phí cho quán nhỏ: viết nội dung, phân tích doanh thu, xếp lịch nhân viên, chatbot chăm sóc khách 24/7.">
+<meta name="theme-color" content="#183048">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 90'%3E%3Crect width='100' height='90' rx='16' fill='%23183048'/%3E%3Cg stroke='%23FAF8F5' stroke-width='11' stroke-linecap='round' fill='none'%3E%3Cpath d='M18,74L46,22'/%3E%3Cpath d='M82,74L54,22'/%3E%3Cpath d='M18,74L82,74'/%3E%3C/g%3E%3Ccircle cx='50' cy='34' r='5.5' fill='%23D05A32'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
+<a href="#main" class="skip-link">Bỏ qua, tới nội dung chính</a>
 <div class="glow-bg"></div>
+
+<div class="topbar">
+  <span class="flag">Mới</span>
+  <span>Ebook <strong>“AI Cho Quán Nhỏ”</strong> — 300 trang + 5 bộ quà “ăn sẵn”, giảm 93% còn 450.000đ</span>
+  <a href="sale-page-cuongdanghiem/index.html">Xem ngay →</a>
+</div>
 
 <header class="site-header">
   <div class="nav-wrap">
     <a href="index.html" class="logo">
-      <svg class="logo-mark" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-        <path d="M72,66 L34,168 L166,168 L128,66" fill="none" stroke="#f5f1e8" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="100" cy="60" r="13" fill="#c15b3a"/>
+      <svg class="logo-mark" viewBox="0 0 100 90" xmlns="http://www.w3.org/2000/svg" fill="none">
+        <path d="M 12 78 L 46 16" stroke="#183048" stroke-width="11" stroke-linecap="round"/>
+        <path d="M 88 78 L 54 16" stroke="#183048" stroke-width="11" stroke-linecap="round"/>
+        <path d="M 12 78 L 88 78" stroke="#183048" stroke-width="11" stroke-linecap="round"/>
+        <circle cx="50" cy="30" r="5.5" fill="#D05A32"/>
       </svg>
-      <span class="logo-word">Cường Đa Nghiệm</span>
+      <span>
+        <span class="logo-word">Cường Đa Nghiệm</span>
+        <span class="logo-rule" style="display:block"></span>
+        <span class="logo-tagline">AI cho quán nhỏ — Marketing &amp; Vận hành</span>
+      </span>
     </a>
     <nav class="main-nav">
       <ul>
@@ -27,82 +45,124 @@
         <li><a href="cong-cu-ai.html" class="active">Công cụ AI</a></li>
         <li><a href="ve-chung-toi.html">Về Chúng Tôi</a></li>
         <li><a href="affiliate.html">Đại Lý</a></li>
-        <li><a href="lien-he.html">Liên Hệ</a></li>
         <li><a href="tuyen-dung.html">Tuyển Dụng</a></li>
+        <li><a href="lien-he.html">Liên Hệ</a></li>
+        <li><a href="sale-page-cuongdanghiem/index.html">Ebook<span class="badge-hot">Hot</span></a></li>
       </ul>
     </nav>
-    <button class="menu-toggle">☰</button>
+    <div class="nav-cta">
+      <a href="sale-page-cuongdanghiem/index.html" class="btn btn-primary btn-sm btn-hot header-cta-desktop">Ebook 450k</a>
+      <button class="menu-toggle" aria-expanded="false">☰</button>
+    </div>
   </div>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
   <section class="page-hero">
-    <span class="pill">🤖 Miễn phí cho mọi quán</span>
-    <h1>Công Cụ AI Của Cường Đa Nghiệm</h1>
-    <p>Bộ công cụ AI giúp bạn xử lý marketing và vận hành quán ngay trong hôm nay — không cần đội ngũ kỹ thuật.</p>
+    <div class="dot-pattern"></div>
+    <span class="pill reveal in">🤖 Miễn phí cho mọi quán</span>
+    <h1 class="reveal in">Công Cụ AI Của Cường Đa Nghiệm</h1>
+    <p class="reveal in d1">Bộ công cụ AI giúp bạn xử lý marketing và vận hành quán ngay trong hôm nay — không cần đội ngũ kỹ thuật.</p>
+    <div class="hero-actions reveal in d2" style="margin-top:26px">
+      <a href="lien-he.html" class="btn btn-primary">Bắt Đầu Miễn Phí →</a>
+    </div>
   </section>
 
-  <section class="section" style="padding-top:10px">
+  <section class="section section-tight">
     <div class="grid grid-3">
-      <div class="card">
+      <div class="card reveal">
         <div class="icon">✍️</div>
         <h3>AI Viết Nội Dung Bán Hàng</h3>
         <p>Tạo caption, tin nhắn khuyến mãi và bài đăng mạng xã hội chỉ trong vài giây.</p>
-        <a href="#" class="btn btn-outline btn-block" style="margin-top:18px">Dùng thử miễn phí</a>
+        <a href="lien-he.html" class="btn btn-outline btn-block btn-sm" style="margin-top:18px">Dùng thử miễn phí</a>
       </div>
-      <div class="card">
+      <div class="card reveal d1">
         <div class="icon">📊</div>
         <h3>AI Phân Tích Doanh Thu</h3>
         <p>Theo dõi doanh thu, món bán chạy và gợi ý cải thiện thực đơn theo tuần.</p>
-        <a href="#" class="btn btn-outline btn-block" style="margin-top:18px">Dùng thử miễn phí</a>
+        <a href="lien-he.html" class="btn btn-outline btn-block btn-sm" style="margin-top:18px">Dùng thử miễn phí</a>
       </div>
-      <div class="card">
+      <div class="card reveal d2">
         <div class="icon">🗓️</div>
         <h3>AI Xếp Lịch Nhân Viên</h3>
         <p>Tự động sắp ca làm hợp lý theo giờ cao điểm, tránh thiếu hoặc dư người.</p>
-        <a href="#" class="btn btn-outline btn-block" style="margin-top:18px">Dùng thử miễn phí</a>
+        <a href="lien-he.html" class="btn btn-outline btn-block btn-sm" style="margin-top:18px">Dùng thử miễn phí</a>
       </div>
-      <div class="card">
+      <div class="card reveal">
         <div class="icon">💬</div>
         <h3>AI Chatbot Chăm Sóc Khách</h3>
         <p>Trả lời tin nhắn, đặt bàn và tư vấn khách hàng tự động 24/7.</p>
-        <a href="#" class="btn btn-outline btn-block" style="margin-top:18px">Dùng thử miễn phí</a>
+        <a href="lien-he.html" class="btn btn-outline btn-block btn-sm" style="margin-top:18px">Dùng thử miễn phí</a>
       </div>
-      <div class="card">
+      <div class="card reveal d1">
         <div class="icon">📦</div>
         <h3>AI Quản Lý Tồn Kho</h3>
         <p>Cảnh báo nguyên liệu sắp hết và gợi ý thời điểm nhập hàng phù hợp.</p>
-        <a href="#" class="btn btn-outline btn-block" style="margin-top:18px">Dùng thử miễn phí</a>
+        <a href="lien-he.html" class="btn btn-outline btn-block btn-sm" style="margin-top:18px">Dùng thử miễn phí</a>
       </div>
-      <div class="card">
+      <div class="card reveal d2">
         <div class="icon">⭐</div>
         <h3>AI Trả Lời Đánh Giá</h3>
         <p>Tự động phản hồi đánh giá trên Google/Facebook một cách chuyên nghiệp, đúng giọng quán.</p>
-        <a href="#" class="btn btn-outline btn-block" style="margin-top:18px">Dùng thử miễn phí</a>
+        <a href="lien-he.html" class="btn btn-outline btn-block btn-sm" style="margin-top:18px">Dùng thử miễn phí</a>
       </div>
     </div>
   </section>
 
-  <section class="section">
-    <div class="section-head">
-      <span class="pill">Cách hoạt động</span>
-      <h2>Chỉ 3 Bước Để Bắt Đầu</h2>
+  <section class="band-navy">
+    <div class="section" style="padding-block:48px">
+      <div class="stats">
+        <div class="reveal"><div class="num"><span data-target="6">0</span></div><div class="label">Công cụ AI sẵn dùng</div></div>
+        <div class="reveal d1"><div class="num"><span data-target="30">0</span>s</div><div class="label">Thời gian tạo tài khoản</div></div>
+        <div class="reveal d2"><div class="num"><span data-target="0">0</span>đ</div><div class="label">Chi phí bắt đầu</div></div>
+        <div class="reveal d3"><div class="num"><span data-target="24">0</span>/7</div><div class="label">Chatbot trực khách</div></div>
+      </div>
     </div>
-    <div class="grid grid-3">
-      <div class="card">
-        <div class="icon">1️⃣</div>
-        <h3>Đăng ký tài khoản</h3>
-        <p>Tạo tài khoản Cường Đa Nghiệm miễn phí chỉ trong 30 giây.</p>
+  </section>
+
+  <section class="band">
+    <div class="section">
+      <div class="section-head reveal">
+        <span class="pill">Cách hoạt động</span>
+        <h2>Chỉ 3 Bước Để Bắt Đầu</h2>
       </div>
-      <div class="card">
-        <div class="icon">2️⃣</div>
-        <h3>Chọn công cụ AI</h3>
-        <p>Lựa chọn công cụ phù hợp với nhu cầu marketing hoặc vận hành của quán bạn.</p>
+      <div class="grid grid-3">
+        <div class="card card-num reveal">
+          <div class="icon">1</div>
+          <h3>Đăng ký tài khoản</h3>
+          <p>Tạo tài khoản Cường Đa Nghiệm miễn phí chỉ trong 30 giây.</p>
+        </div>
+        <div class="card card-num reveal d1">
+          <div class="icon">2</div>
+          <h3>Chọn công cụ AI</h3>
+          <p>Lựa chọn công cụ phù hợp với nhu cầu marketing hoặc vận hành của quán bạn.</p>
+        </div>
+        <div class="card card-num reveal d2">
+          <div class="icon">3</div>
+          <h3>Áp dụng ngay</h3>
+          <p>Nhận kết quả tức thì và áp dụng trực tiếp vào công việc hằng ngày của quán.</p>
+        </div>
       </div>
-      <div class="card">
-        <div class="icon">3️⃣</div>
-        <h3>Áp dụng ngay</h3>
-        <p>Nhận kết quả tức thì và áp dụng trực tiếp vào công việc hằng ngày của quán.</p>
+    </div>
+  </section>
+
+  <section class="section" style="max-width:840px">
+    <div class="section-head reveal">
+      <span class="pill">Thắc mắc</span>
+      <h2>Về Bộ Công Cụ Miễn Phí</h2>
+    </div>
+    <div class="reveal">
+      <div class="faq-item">
+        <button class="faq-q">Miễn phí thật hay dùng thử vài ngày rồi thu tiền?<span class="chev">▼</span></button>
+        <div class="faq-a">Chatbot và AI viết nội dung có bản miễn phí dùng lâu dài với giới hạn lượt sử dụng mỗi tháng — đủ cho quán nhỏ. Bạn chỉ trả tiền khi cần dùng nhiều hơn hoặc muốn thêm công cụ vận hành.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Tôi cần máy tính hay chỉ điện thoại là đủ?<span class="chev">▼</span></button>
+        <div class="faq-a">Chỉ cần điện thoại. Toàn bộ công cụ chạy trên trình duyệt điện thoại, không phải cài phần mềm gì thêm.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Chatbot có trả lời sai làm mất khách không?<span class="chev">▼</span></button>
+        <div class="faq-a">Bạn nạp sẵn thực đơn, giá và giờ mở cửa cho chatbot. Với câu hỏi nằm ngoài phạm vi đó, chatbot sẽ xin số điện thoại và chuyển lại cho bạn thay vì trả lời bừa.</div>
       </div>
     </div>
   </section>
@@ -110,7 +170,10 @@
   <div class="cta-banner">
     <h2>Trải Nghiệm Công Cụ AI Ngay Hôm Nay</h2>
     <p>Miễn phí hoàn toàn cho quán đăng ký mới — không cần thẻ tín dụng.</p>
-    <a href="lien-he.html" class="btn btn-primary">Bắt Đầu Miễn Phí →</a>
+    <div class="hero-actions" style="margin-bottom:0">
+      <a href="lien-he.html" class="btn btn-primary btn-lg">Bắt Đầu Miễn Phí →</a>
+      <a href="sale-page-cuongdanghiem/index.html" class="btn btn-outline btn-lg">Xem Ebook Hướng Dẫn</a>
+    </div>
   </div>
 </main>
 
@@ -118,9 +181,11 @@
   <div class="footer-grid">
     <div>
       <a href="index.html" class="logo" style="margin-bottom:14px">
-        <svg class="logo-mark" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-          <path d="M72,66 L34,168 L166,168 L128,66" fill="none" stroke="#f5f1e8" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
-          <circle cx="100" cy="60" r="13" fill="#c15b3a"/>
+        <svg class="logo-mark" viewBox="0 0 100 90" xmlns="http://www.w3.org/2000/svg" fill="none">
+          <path d="M 12 78 L 46 16" stroke="#FAF8F5" stroke-width="11" stroke-linecap="round"/>
+          <path d="M 88 78 L 54 16" stroke="#FAF8F5" stroke-width="11" stroke-linecap="round"/>
+          <path d="M 12 78 L 88 78" stroke="#FAF8F5" stroke-width="11" stroke-linecap="round"/>
+          <circle cx="50" cy="30" r="5.5" fill="#D05A32"/>
         </svg>
         <span class="logo-word">Cường Đa Nghiệm</span>
       </a>
@@ -129,9 +194,10 @@
     <div>
       <h4>Giải pháp</h4>
       <ul>
-        <li><a href="san-pham.html">Marketing AI</a></li>
-        <li><a href="san-pham.html">Vận hành AI</a></li>
+        <li><a href="san-pham.html#marketing">Marketing AI</a></li>
+        <li><a href="san-pham.html#van-hanh">Vận hành AI</a></li>
         <li><a href="cong-cu-ai.html">Công cụ AI</a></li>
+        <li><a href="sale-page-cuongdanghiem/index.html">Ebook AI Cho Quán Nhỏ</a></li>
       </ul>
     </div>
     <div>
@@ -146,16 +212,21 @@
       <h4>Hỗ trợ</h4>
       <ul>
         <li><a href="lien-he.html">Liên hệ</a></li>
-        <li><a href="lien-he.html">Câu hỏi thường gặp</a></li>
-        <li><a href="lien-he.html">Chính sách bảo mật</a></li>
+        <li><a href="lien-he.html#faq">Câu hỏi thường gặp</a></li>
+        <li><a data-zalo-link href="#" target="_blank" rel="noopener">Chat Zalo</a></li>
       </ul>
     </div>
   </div>
   <div class="footer-bottom">
     <span>© 2026 Cường Đa Nghiệm. Bản quyền thuộc về Cường Đa Nghiệm.</span>
-    <span>Điều khoản dịch vụ · Chính sách bảo mật</span>
+    <span>Hotline &amp; Zalo: <a data-zalo-tel href="#"><strong data-zalo-text>0905713413</strong></a></span>
   </div>
 </footer>
+
+<div class="float-contact">
+  <a class="float-btn float-top" href="#" aria-label="Lên đầu trang">↑</a>
+  <a class="float-btn float-zalo" data-zalo-link href="#" target="_blank" rel="noopener" aria-label="Chat Zalo">Zalo</a>
+</div>
 
 <script src="js/main.js"></script>
 </body>
